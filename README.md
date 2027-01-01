@@ -19,6 +19,8 @@
 
 *Promotional artwork, not a verified runtime screenshot.*
 
+[![DOWNLOAD DEVDECK NEON](https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-DEVDECK%20NEON-39FF14?style=for-the-badge&labelColor=24103D)](https://github.com/thePinboard/devdeck-neon/releases/tag/v1.1.0)
+
 ## Get started
 
 Download the appropriate files from the repository's Releases section once published. Install **one** Windows package (MSI recommended for a fresh installation, or EXE), or use the Linux archive. Install the Android APK, start the desktop agent and pair both devices on the same trusted private network using the one-time QR code. See [installation](docs/INSTALLATION.md) for details.
@@ -42,6 +44,8 @@ Windows installers are not Authenticode-signed. Verify hashes and investigate se
 ## Source layout
 
 `agent/` — Go desktop agent and shared web UI; `android/` — Java client; `windows/` — C# helpers and packaging; `browser/` — extension; `linux/` — packaging; `tests/` — integration and Android tests; `licenses/` — retained third-party notices.
+
+[![DOWNLOAD DEVDECK NEON](https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-DEVDECK%20NEON-39FF14?style=for-the-badge&labelColor=24103D)](https://github.com/thePinboard/devdeck-neon/releases/tag/v1.1.0)
 
 ## License
 
