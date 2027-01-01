@@ -1,0 +1,143 @@
+Dein PC. Ein Fingertipp.|Your PC. One tap.
+Öffne DevDeck Studio auf dem PC. Verbinde beide Geräte mit demselben Heimnetz und scanne den QR-Code.|Open DevDeck Studio on your PC. Connect both devices to the same home network and scan the QR code.
+Offline|Offline
+Verbunden|Connected
+Vorschau · Keine PC-Aktion|Preview · No action sent
+Zum Bestätigen gedrückt halten|Hold to confirm
+YouTube-Erweiterung verbinden|Connect the YouTube extension
+OBS-Verbindung prüfen|Check the OBS connection
+Profil fixiert|Profile pinned
+Automatik|Auto-switch
+Auf diesem PC nicht verfügbar|Not available on this PC
+Haptik|Haptics
+Klickton|Key sound
+Display aktiv|Keep display awake
+Nach 3 Minuten dimmen|Dim after 3 minutes
+Gerätesperre verwenden|Use device lock
+Lizenzen|Licenses
+Entfernen|Remove
+Code eingeben|Enter code
+Taste gedrückt halten, um sie als Favorit zu speichern.|Press and hold a key to add it to your favorites.
+Zuletzt|Recent
+Taste bearbeiten|Edit key
+Aktion|Action
+Verschieben|Move
+Zurücksetzen|Reset
+Vorheriger|Previous
+Keine Audiositzungen|No audio sessions
+Eingabe im PC-Editor freigeben|Enable input in the PC editor
+Zeit abgelaufen|Time is up
+PC-Helligkeit · WMI / DDC/CI / brightnessctl|PC brightness · WMI / DDC/CI / brightnessctl
+Rückgängig|Undo
+Aufgabe|Exercise
+Zufall|Random
+Verbindung wird aufgebaut …|Connecting …
+PC beschäftigt|PC busy
+Nicht freigegeben|Not approved
+Aktion nicht verfügbar|Action unavailable
+Kopplung fehlgeschlagen · QR-Code erneuern|Pairing failed · Create a new QR code
+QR-Code ungültig|Invalid QR code
+Code abgelaufen|Code expired
+Zugriff widerrufen|Access revoked
+Gerätesperre einrichten|Set up a device lock
+Lokales Netzwerk freigeben|Allow local network access
+Kamera nicht freigegeben|Camera access denied
+Speichern fehlgeschlagen|Could not save
+Tastenkürzel|Hotkey
+Programm / Datei / Ordner|App / file / folder
+Skript|Script
+Ordner / Profil|Folder / profile
+Makro|Macro
+Werkzeug|Tool
+Werkzeuge|Tools
+Starte DevDeck erneut über das Startmenü.|Open DevDeck again from your app launcher.
+Gespeichert|Saved
+Neue Taste|New key
+Symbol|Icon
+Wert|Value
+Datei|File
+Ablegen|Drop file
+Schritte mit Semikolon trennen. wait/500 wartet 500 ms. if/code prüft die aktive App.|Separate steps with semicolons. wait/500 pauses for 500 ms. if/code checks the active app.
+Schritt hinzufügen|Add step
+Nur vertrauenswürdige lokale Skripte verwenden.|Only use trusted local scripts.
+Größe|Size
+Gedrückt halten|Hold to confirm
+Profilname|Profile name
+Spalten|Columns
+Zeilen|Rows
+Prozessnamen durch Kommas trennen.|Separate process names with commas.
+Neues Profil|New profile
+Profil kopieren|Duplicate profile
+Profil löschen|Delete profile
+JSON exportieren|Export JSON
+JSON importieren|Import JSON
+Vorlagen laden|Load defaults
+Nur für eigene Geräte im privaten Netz freigeben.|Only allow your own devices on a private network.
+Touchpad + Tastatur|Touchpad + keyboard
+OBS-Passwort|OBS password
+Für YouTube die Erweiterung aus dem Projekt installieren.|For YouTube, install the extension included with the project.
+Agent beenden|Quit agent
+Wähle eine Taste zum Bearbeiten. Ziehe Tasten zum Sortieren oder lege eine URL darauf ab.|Select a key to edit. Drag keys to reorder them or drop a URL onto a key.
+Taste|Key
+Profil|Profile
+Ungültiges Profil|Invalid profile
+Alle Belegungen prüfen. Beim Speichern werden die bisherigen Profile ersetzt.|Check all actions. Saving replaces the current profiles.
+Übernehmen|Apply
+Datei in das Windows-Fenster ziehen|Drag the file into the Windows window
+Vollständigen Pfad eintragen|Enter the full path
+Neu laden · Profil geändert|Reload · Profile changed
+Prüfe die Belegung|Check the assignment
+IP des PCs im selben WLAN auswählen.|Select the PC address on the same local network.
+QR-Code erstellen|Create QR code
+Geräte|Devices
+Widerrufen|Revoke
+Noch keine Geräte|No devices yet
+Code kopieren|Copy code
+Raster vergrößern|Increase grid size
+Kopiert|Copied
+Automatik direkt am Android-Gerät einstellen|Configure auto-switching on Android
+Bedienung am Android-Gerät|Control from Android
+Rechner|Calculator
+Fenster|Windows
+Audiomixer|Audio mixer
+Aufnahme|Record
+Vollbild|Full screen
+Kopfhörer|Headphones
+Arbeitsstart|Start work
+Kalender|Calendar
+Grußformel|Sign-off
+Neu|New
+Drucken|Print
+Präsentieren|Present
+Schwarzbild|Black screen
+Beenden|End
+Projektstart|Start project
+Befehle|Commands
+Stopp|Stop
+Formatieren|Format
+Kommentar|Comment
+Unterricht|Lesson
+Teilen|Share
+Melden|Raise hand
+Kamera|Camera
+Kapitel|Chapter
+Stumm|Mute
+Schnitt|Cut
+Blende|Transition
+Untertitel|Captions
+Kino|Theater
+Zeitlink|Timestamp link
+Projektordner|Project folder
+Netzwerk|Network
+Ereignisse|Events
+Dienste|Services
+Prozesse|Processes
+Abbruch|Abort
+Sperren|Lock
+Audioausgang|Audio output
+Taskmanager|Task manager
+Material|Materials
+Koppeln fehlgeschlagen|Pairing failed
+Räuspern|Push to mute
+Zum Stummschalten gedrückt halten|Hold to mute
+Häufig benutzt|Frequently used

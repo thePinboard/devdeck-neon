@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.devdeck.mobile.neon" android:versionCode="11000" android:versionName="1.1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="37"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+    <application android:allowBackup="false" android:fullBackupContent="false" android:icon="@mipmap/launcher" android:roundIcon="@mipmap/launcher" android:label="DevDeck Neon" android:theme="@style/Deck" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="true">
+        <activity android:name="app.devdeck.mobile.Main" android:exported="true" android:windowSoftInputMode="adjustResize" android:launchMode="singleTop" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|screenLayout|uiMode|density">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name="app.devdeck.mobile.Scan" android:exported="false"/>
+    </application>
+</manifest>

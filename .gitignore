@@ -1,0 +1,13 @@
+android/build/
+dist/
+*.p12
+*.pass
+*.pem
+*.jks
+settings.json
+
+*.keystore
+*.pfx
+.env
+*.log
+__pycache__/

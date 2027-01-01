@@ -1,0 +1,9 @@
+{
+  "name": "app.devdeck.media",
+  "description": "DevDeck \u00b7 YouTube",
+  "path": "__AGENT__",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://phcffaalepldcdjoedeopehfnkiilmec/"
+  ]
+}

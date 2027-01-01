@@ -1,0 +1,10 @@
+<resources>
+  <color name="terminal_background">#0E0919</color>
+  <style name="Deck" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#060609</item>
+    <item name="android:colorAccent">#83FF69</item>
+    <item name="android:navigationBarColor">#060609</item>
+    <item name="android:statusBarColor">#060609</item>
+    <item name="android:windowActionModeOverlay">true</item>
+  </style>
+</resources>

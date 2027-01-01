@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "DevDeck \u00b7 YouTube",
+  "version": "1.1.0",
+  "description": "Control YouTube playback from your locally paired DevDeck.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA8krSqZ7zDiK39Hxsi6DKHoKmv4whv+0aa8LHF3sX0ipgaO6OWcDd+3+zgy48L0wea0exOJ8487674wVvdNXJb8wUDMYluncXwjsmgbFLp+KWdsw47Ou1xbNq3SloZriZxzrbjGiLW7QDhml6Rnuhhx5YkD8l6rUpftdOvsmdJkwJwzhwLet3MhYVkfTmRMa3QzpsAJub9om1BqwyGLPoQILFE7dO639aMRD2CpvyrRq2D0o/K/smxUOLtoYNDN5tfzVaiV9tmZW+Sy4vgaP5CIyEi65fQ6R5KQD43E5FJtvFzTEAehlf1KuMgvXYTJJwuHWCtqVHntJCI18x80qVPwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "player.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "DevDeck \u00b7 Verbindungsstatus",
+    "default_popup": "status.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
